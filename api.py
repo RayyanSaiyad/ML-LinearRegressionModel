@@ -1,4 +1,4 @@
-from fastapi import FasiAPI
+from fastapi import FastAPI
 from pydantic import BaseModel  # DEFINE STRUCTURE AND VALIDATION
 import joblib 
 
