@@ -1,4 +1,4 @@
-python >= 3.15.2
+python
 FastAPI
 scikit-learn
 pandas
